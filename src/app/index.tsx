@@ -20,6 +20,18 @@ export default function Index() {
         title="Tela de Senha"
         onPress={() => router.push("/senha")}
       />
+
+      <Text></Text>
+      <Button
+        title="ExemploFlatList2"
+        onPress={() => router.push("/escola")}
+      />
+      <Text></Text>
+      <Button
+        title="Exercicio 6"
+        onPress={() => router.push("/exercicio6")}
+      />
+    
     </View>
   );
 }
